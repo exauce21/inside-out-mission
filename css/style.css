@@ -717,6 +717,16 @@ button { font: inherit; cursor: pointer; }
 .coming-soon { padding-top: 100px; text-align: center; }
 .coming-soon h1 { color: var(--c-teal); }
 .coming-soon p { margin-top: 20px; font-size: 20px; font-weight: 300; line-height: 35px; }
+.yourverse { padding-bottom: 100px; }
+.yourverse .container > p:first-of-type { max-width: 760px; margin-left: auto; margin-right: auto; }
+.yv-verse { color: var(--c-teal); }
+.yv-socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 40px 0 0; padding: 0; list-style: none; }
+.yv-socials .btn { padding: 18px 26px; font-size: 17px; font-weight: 500; color: #fff; }
+.yv-socials .btn .icon { height: 18px; fill: currentColor; }
+.btn--instagram { background: linear-gradient(45deg, #f09433, #dc2743 50%, #bc1888); }
+.btn--instagram:hover { box-shadow: 0 6px 16px rgba(188, 24, 136, .3); }
+.btn--tiktok { background: var(--c-ink); }
+.btn--tiktok:hover { background: #333; }
 
 /* -------------------------------------------------------------------------
    11. Retreat (retreat.html)
